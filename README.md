@@ -68,4 +68,5 @@
 
 > Этот профиль используется как навигационная страница.  
 > Основной контент и обновления — в репозитории.
+> <meta name="google-site-verification" content="EjLsh7BEqNXPoATPWkq7GSvl4sivZgAJVQWYsJCfVLU" />
 
